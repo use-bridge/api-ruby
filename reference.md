@@ -4102,54 +4102,6 @@ client.services.get_service_note(id: "id")
 </dl>
 </details>
 
-<details><summary><code>client.services.<a href="/lib/BridgeApi/services/client.rb">delete_service_note</a>(id:) -> </code></summary>
-<dl>
-<dd>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.services.delete_service_note(id: "id")
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**id:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `BridgeApi::Services::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
 ## Services Payments
 <details><summary><code>client.services.payments.<a href="/lib/BridgeApi/services/payments/client.rb">list_service_payments</a>(id:) -> BridgeApi::Services::Payments::Types::ServicePaymentsListV1Response</code></summary>
 <dl>
