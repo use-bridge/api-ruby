@@ -57,6 +57,8 @@ module BridgeApi
         field :scored_assessments, -> { Internal::Types::Array[BridgeApi::Notes::Types::NoteCreateV1ResponseAddendaElementDataFieldScoredAssessment] }, optional: true, nullable: false, api_name: "SCORED_ASSESSMENTS"
 
         field :initiating_visit_date, -> { String }, optional: true, nullable: false, api_name: "INITIATING_VISIT_DATE"
+
+        field :sleep_study_date, -> { String }, optional: true, nullable: false, api_name: "SLEEP_STUDY_DATE"
       end
     end
   end
